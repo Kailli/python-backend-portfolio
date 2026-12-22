@@ -4,13 +4,13 @@ Static portfolio presenting Python backend and enterprise software experience, p
 
 ## Personal demo projects
 
-Each project card includes its flow diagram and a link to its source repository:
+Each card opens a full-size diagram rendered from the Mermaid source in its repository README.
 
-- **Deliver Order Robot System** — restaurant ordering and simulated robotic delivery demo. [GitHub repository](https://github.com/Kailli/deliver_order_robot_system)
-- **CloudSentinel** — cloud monitoring and incident visibility demo. [GitHub repository](https://github.com/Kailli/cloudSentinel)
-- **LedgerSync** — financial data import and reconciliation workflow demo. [GitHub repository](https://github.com/Kailli/ledgersync)
+- [LedgerSync](https://github.com/Kailli/ledgersync) validates synthetic statements, suggests ledger matches and records review decisions.
+- [CloudSentinel](https://github.com/Kailli/cloudSentinel) schedules HTTP checks, tracks incidents and retries failed notifications.
+- [Deliver Order Robot System](https://github.com/Kailli/deliver_order_robot_system) demonstrates authentication, kitchen access and menu suggestions. The cart is held in memory. Order persistence and robot delivery are planned.
 
-The diagrams are conceptual project flow illustrations. They do not by themselves indicate that every component is implemented or deployed.
+The diagrams show the current restaurant architecture, CloudSentinel system architecture and LedgerSync reconciliation flow.
 
 ## Local preview
 
@@ -26,11 +26,11 @@ Open [http://localhost:8097/](http://localhost:8097/). The site is static and ha
 
 - `index.html` contains profile content, project cards, experience, and SEO metadata.
 - `styles.css` contains the visual theme and responsive layouts.
-- `script.js` enhances mobile navigation and the introduction video dialog.
+- `script.js` enhances mobile navigation and contact links.
 - `professional_photo.jpg` and `professional_photo-480.jpg` are the profile portrait variants; `favicon.svg` supplies the icon.
-- `deliver-order-diagram.png`, `cloudSentinel-diagram.png`, and `LedgerSync-diagram.png` are the personal demo project flow diagrams.
+- The three `*-diagram.png` files contain the project diagrams. The linked CV is `EaintThwinKyaw_PythonDeveloperCV.pdf`.
 - `fonts/` contains local Inter and Instrument Serif font files with their SIL Open Font Licenses.
 
 ## Checks
 
-There is no framework build or automated test command. Run `node --check script.js` for a JavaScript syntax check, then use a browser to review navigation, project links and diagrams, case studies, and the introduction video.
+There is no framework build or automated test command. Run `node --check script.js` for a JavaScript syntax check, then use a browser to review navigation, project links and diagrams, case studies, and the CV.

@@ -374,7 +374,8 @@ h3 {
 .project-grid { display: grid; align-items: start; gap: 20px; }
 
 #personal-projects .project-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
-#personal-projects .project > img {
+.diagram-link { display: block; cursor: zoom-in; }
+#personal-projects .diagram-link > img {
   display: block;
   width: 100%;
   height: clamp(190px, 22vw, 270px);
