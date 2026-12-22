@@ -373,6 +373,25 @@ h3 {
 
 .project-grid { display: grid; align-items: start; gap: 20px; }
 
+#personal-projects .project-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+#personal-projects .project > img {
+  display: block;
+  width: 100%;
+  height: clamp(190px, 22vw, 270px);
+  padding: 16px;
+  background: #07111b;
+  object-fit: contain;
+  border-bottom: 1px solid var(--line);
+}
+
+#personal-projects .project-body { gap: 12px; }
+#personal-projects .project-body .eyebrow,
+#personal-projects .project-body h3,
+#personal-projects .project-body p { margin: 0; }
+#personal-projects .project-body h3 { line-height: 1.15; }
+#personal-projects .project-body > p:not(.eyebrow) { line-height: 1.55; }
+#personal-projects .project-body .button { align-self: flex-start; margin-top: 4px; }
+
 .project {
   display: flex;
   flex-direction: column;
