@@ -390,6 +390,7 @@ h3 {
 #personal-projects .project-body h3,
 #personal-projects .project-body p { margin: 0; }
 #personal-projects .project-body h3 { line-height: 1.15; }
+#personal-projects .preview-note { color: var(--muted); font-size: .82rem; }
 #personal-projects .project-body > p:not(.eyebrow) { line-height: 1.55; }
 #personal-projects .project-body .button { align-self: flex-start; margin-top: 4px; }
 

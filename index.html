@@ -117,8 +117,7 @@
     <section class="section projects-section" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
         <div class="section-heading">
-          <h2 id="projects-title">Featured Engineering Projects</h2>
-          <p>Backend systems, integrations, and workflow automation for banking, HR, and enterprise operations.</p>
+          <h2 id="projects-title">Projects at Work</h2>
         </div>
         <div class="project-grid">
           <article class="project">
@@ -129,15 +128,12 @@
             <div class="project-body">
               <p class="eyebrow">Enterprise Backend / Banking</p>
               <h3 id="budget-title">Banking Budget Planning &amp; Approval System</h3>
-              <p>Built Python workflows to validate budget submissions, route approvals, and support reporting.</p>
+              <p>I built the Python workflow that checks bank budget submissions and sends them to the right reviewers.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>PostgreSQL</li><li>Odoo</li></ul>
               <details class="case-study">
                 <summary aria-describedby="budget-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>Business problem</dt><dd>A bank needed to collect budget plans, apply business rules consistently, and route submissions for approval.</dd></div>
-                  <div><dt>My contribution</dt><dd>I developed Python backend workflows for budget planning, approval routing, and reporting support.</dd></div>
-                  <div><dt>Technical implementation</dt><dd>I implemented business rules and server-side validation in Odoo, using PostgreSQL-backed budget records to support reporting.</dd></div>
-                  <div><dt>Business outcome</dt><dd>Budget entries could move through validation and approval in one workflow, with records available for reporting.</dd></div>
+                  <div><dt>How it works</dt><dd>Odoo checks each submission against the bank’s rules and routes it through multiple levels of approval. Budget records stay in PostgreSQL for reporting.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -152,15 +148,12 @@
             <div class="project-body">
               <p class="eyebrow">System Integration / HR Technology</p>
               <h3 id="biometric-title">HR Attendance &amp; Biometric Integration</h3>
-              <p>Connected biometric devices to HR systems and automated attendance processing for payroll workflows.</p>
+              <p>I connected ZKT biometric devices to Odoo so their logs could feed attendance and payroll.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>PostgreSQL</li><li>Odoo</li><li>Device Integration</li></ul>
               <details class="case-study">
                 <summary aria-describedby="biometric-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>Business problem</dt><dd>HR and payroll workflows needed attendance records from biometric devices.</dd></div>
-                  <div><dt>My contribution</dt><dd>I integrated the devices with Odoo and implemented backend processing for employee attendance.</dd></div>
-                  <div><dt>Technical implementation</dt><dd>Python integration logic processed device data into PostgreSQL-backed attendance records used by Odoo HR and payroll workflows.</dd></div>
-                  <div><dt>Business outcome</dt><dd>Device data could feed employee attendance workflows automatically and serve as an input to payroll.</dd></div>
+                  <div><dt>How it works</dt><dd>A server-side Python scheduler fetches ZKT logs over SFTP and syncs them to Odoo for attendance and payroll. Attendance updates can wait until the next scheduled sync, which limits unnecessary requests and server load.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -174,16 +167,13 @@
             </figure>
             <div class="project-body">
               <p class="eyebrow">Backend Engineering / APIs</p>
-              <h3 id="api-title">Mobile Application &amp; REST API Integration</h3>
-              <p>Developed and supported REST APIs for attendance, remaining working hours, and employee notifications.</p>
+              <h3 id="api-title">Mobile HR App &amp; REST APIs</h3>
+              <p>I built APIs for a mobile HR app used by 8 companies, with around 100 users at one company.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>REST APIs</li><li>JSON</li><li>PostgreSQL</li><li>Odoo</li></ul>
               <details class="case-study">
                 <summary aria-describedby="api-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>Business problem</dt><dd>A mobile app and mini-app needed to exchange employee information with an enterprise HR backend.</dd></div>
-                  <div><dt>My contribution</dt><dd>I developed REST APIs, supported both integrations, and investigated timeouts and other API issues in production.</dd></div>
-                  <div><dt>Technical implementation</dt><dd>Python APIs exchanged JSON with mobile clients and used Odoo models and PostgreSQL records to serve attendance, remaining working hours, and notifications.</dd></div>
-                  <div><dt>Business outcome</dt><dd>Employees could access attendance information, remaining working hours, and notifications through the integrated applications.</dd></div>
+                  <div><dt>HR app</dt><dd>Employees can check attendance, remaining work hours, and notifications. The app supports one device per user and up to 3 backend accounts per company.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -198,15 +188,32 @@
             <div class="project-body">
               <p class="eyebrow">Enterprise Applications</p>
               <h3 id="erp-title">Enterprise ERP &amp; Business Automation</h3>
-              <p>Customized Odoo workflows across manufacturing, inventory, point of sale, finance, and supply chain.</p>
+              <p>I customized Odoo for manufacturing, inventory, finance, and supply chain teams and supported point-of-sale integrations.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>JavaScript</li><li>PostgreSQL</li><li>Odoo</li></ul>
               <details class="case-study">
                 <summary aria-describedby="erp-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>Business problem</dt><dd>Manufacturing and retail teams needed ERP workflows that matched their operating processes.</dd></div>
-                  <div><dt>My contribution</dt><dd>I implemented manufacturing, inventory, supply chain, and finance workflows and supported point-of-sale integrations.</dd></div>
-                  <div><dt>Technical implementation</dt><dd>I extended Odoo business logic in Python, customized application behavior in JavaScript, and worked with relational data in PostgreSQL.</dd></div>
-                  <div><dt>Business outcome</dt><dd>Teams could run more of their day-to-day operating and financial processes in the ERP, with recurring workflow steps handled by the application.</dd></div>
+                  <div><dt>How it works</dt><dd>I changed Python business rules and JavaScript screens to match how teams worked day to day. Odoo handled recurring steps and stored the records in PostgreSQL.</dd></div>
+                </dl>
+                <p class="confidential">Enterprise Project · Confidential</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="workflow workflow-api">
+              <figcaption>Illustrative workflow</figcaption>
+              <ol><li>Gold mini-app</li><li>Gold backend</li><li>Banking APIs</li></ol>
+            </figure>
+            <div class="project-body">
+              <p class="eyebrow">Backend Engineering / Banking</p>
+              <h3 id="gold-title">Gold Mini-App in a Banking Payment App</h3>
+              <p>I built APIs and the main dashboard backend for the Gold mini-app, and integrated the Gold backend with banking APIs.</p>
+              <details class="case-study">
+                <summary aria-describedby="gold-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
+                <dl class="case-facts">
+                  <div><dt>How it works</dt><dd>The Gold mini-app runs inside the banking payment app. Each has its own frontend and backend. The Gold frontend calls Gold APIs, and the Gold backend connects to banking APIs.</dd></div>
+                  <div><dt>API fix</dt><dd>I resolved an overwrite issue in the Gold mini-app API.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -219,35 +226,46 @@
     <section class="section projects-section" id="personal-projects" aria-labelledby="personal-projects-title">
       <div class="wrap">
         <div class="section-heading">
-          <h2 id="personal-projects-title">Personal Engineering Projects</h2>
-          <p>Three independent FastAPI projects. Select a diagram to open it at full size.</p>
+          <h2 id="personal-projects-title">Personal Projects</h2>
         </div>
         <div class="project-grid">
           <article class="project">
-            <a class="diagram-link" href="deliver-order-diagram.png" target="_blank" rel="noopener"><img src="deliver-order-diagram.png" alt="Deliver Order Robot System project flow diagram" loading="lazy"></a>
+            <a class="diagram-link" href="images/projects/cloudsentinel-overview.svg" target="_blank" rel="noopener"><img src="images/projects/cloudsentinel-overview.svg" alt="Open the illustrative CloudSentinel dashboard preview" loading="lazy"></a>
             <div class="project-body">
-              <p class="eyebrow">Personal Demo Project</p>
-              <h3>Deliver Order Robot System</h3>
-              <p>I built staff login, kitchen access checks and a menu assistant that uses local rules. The Expo app keeps the cart in memory. Order submission and robot delivery are planned.</p>
-              <a class="button button-outline" href="https://github.com/Kailli/deliver_order_robot_system" target="_blank" rel="noopener">View GitHub Repository</a>
-            </div>
-          </article>
-          <article class="project">
-            <a class="diagram-link" href="cloudSentinel-diagram.png" target="_blank" rel="noopener"><img src="cloudSentinel-diagram.png" alt="CloudSentinel monitoring and incident response flow diagram" loading="lazy"></a>
-            <div class="project-body">
-              <p class="eyebrow">Personal Demo Project</p>
               <h3>CloudSentinel</h3>
-              <p>I used Celery and Redis to schedule HTTP checks, track incidents through recovery and retry failed alerts. Operators can review incident history through FastAPI.</p>
-              <a class="button button-outline" href="https://github.com/Kailli/cloudSentinel" target="_blank" rel="noopener">View GitHub Repository</a>
+              <p class="preview-note">Illustrative dashboard preview</p>
+              <p>I built CloudSentinel to see when a service goes down and when it recovers. A React console shows incident history, and background jobs run HTTP checks and retry alerts.</p>
+              <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Celery</li><li>Redis</li></ul>
+              <div class="actions">
+                <a class="button button-outline" href="https://github.com/Kailli/cloudSentinel" target="_blank" rel="noopener">View GitHub Repository</a>
+                <a class="text-link" href="cloudSentinel-diagram.png" target="_blank" rel="noopener">Architecture diagram</a>
+              </div>
             </div>
           </article>
           <article class="project">
-            <a class="diagram-link" href="LedgerSync-diagram.png" target="_blank" rel="noopener"><img src="LedgerSync-diagram.png" alt="LedgerSync financial reconciliation flow diagram" loading="lazy"></a>
+            <a class="diagram-link" href="images/projects/ledgersync-dashboard.svg" target="_blank" rel="noopener"><img src="images/projects/ledgersync-dashboard.svg" alt="Open the illustrative LedgerSync dashboard preview" loading="lazy"></a>
             <div class="project-body">
-              <p class="eyebrow">Personal Demo Project</p>
               <h3>LedgerSync</h3>
-              <p>I built a CSV and Excel importer that validates bank statements before users confirm them. The API explains suggested ledger matches and records a second reviewer’s decision.</p>
-              <a class="button button-outline" href="https://github.com/Kailli/ledgersync" target="_blank" rel="noopener">View GitHub Repository</a>
+              <p class="preview-note">Illustrative dashboard preview</p>
+              <p>LedgerSync checks CSV and Excel bank statements before import. I built it to show why a match was suggested and record what a second reviewer decided.</p>
+              <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>SQLAlchemy</li></ul>
+              <div class="actions">
+                <a class="button button-outline" href="https://github.com/Kailli/ledgersync" target="_blank" rel="noopener">View GitHub Repository</a>
+                <a class="text-link" href="LedgerSync-diagram.png" target="_blank" rel="noopener">Architecture diagram</a>
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <a class="diagram-link" href="images/projects/deliver-order-app.png" target="_blank" rel="noopener"><img src="images/projects/deliver-order-app.png" alt="Open a screenshot of the Deliver Order Robot System table selection screen" loading="lazy"></a>
+            <div class="project-body">
+              <h3>Deliver Order Robot System</h3>
+              <p class="preview-note">Expo prototype screenshot</p>
+              <p>I built staff login, kitchen access by role, and a rules-based menu assistant. The Expo prototype lets guests browse the menu and fill a cart. Order submission and robot delivery are planned.</p>
+              <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>PostgreSQL</li><li>Alembic</li><li>Expo</li></ul>
+              <div class="actions">
+                <a class="button button-outline" href="https://github.com/Kailli/deliver_order_robot_system" target="_blank" rel="noopener">View GitHub Repository</a>
+                <a class="text-link" href="deliver-order-diagram.png" target="_blank" rel="noopener">Architecture diagram</a>
+              </div>
             </div>
           </article>
         </div>
@@ -279,9 +297,10 @@
             <p class="company">Python Backend Development &amp; Enterprise Systems</p>
             <p class="company">Myanmar Software Integrated Solutions (MSIS)</p>
             <ul>
-              <li>Build Python backend workflows for banking budget planning and approvals.</li>
-              <li>Develop REST APIs for employee attendance, remaining working hours, and notifications.</li>
-              <li>Integrate biometric devices and third-party services with enterprise applications.</li>
+              <li>Build Python workflows for bank budget checks and multi-level approvals.</li>
+              <li>Build REST APIs for a mobile HR app used by 8 companies, with around 100 users at one company.</li>
+              <li>Schedule ZKT attendance syncs to Odoo with Python and SFTP to limit server load.</li>
+              <li>Build Gold mini-app APIs and the dashboard backend, and integrate the Gold backend with banking APIs.</li>
               <li>Deploy and support applications on AWS EC2 and on-premises Linux servers.</li>
               <li>Troubleshoot API timeouts, Docker deployments, Nginx configurations, and production application issues.</li>
               <li>Review code and mentor junior developers.</li>
@@ -341,7 +360,7 @@
           <h2 id="contact-title">Let’s Build Reliable<br>Software Together</h2>
           <p>I’m based in Yangon and looking for Python backend roles in Singapore. I’m also open to remote work.</p>
           <div class="actions">
-            <a class="button button-primary" href="#cv-link" data-link="cv-link">View CV <svg class="icon icon-small" aria-hidden="true"><use href="#i-external"/></svg></a>
+            <a class="button button-primary" href="EaintThwinKyaw_PythonDeveloperCV.pdf" target="_blank" rel="noopener">View CV <svg class="icon icon-small" aria-hidden="true"><use href="#i-external"/></svg></a>
           </div>
         </div>
         <dl class="contact-list">

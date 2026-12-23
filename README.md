@@ -4,7 +4,7 @@ Static portfolio presenting Python backend and enterprise software experience, p
 
 ## Personal demo projects
 
-Each card opens a full-size diagram rendered from the Mermaid source in its repository README.
+Each card includes its tech stack, a dashboard illustration or app screenshot, and a link to the full-size architecture diagram.
 
 - [LedgerSync](https://github.com/Kailli/ledgersync) validates synthetic statements, suggests ledger matches and records review decisions.
 - [CloudSentinel](https://github.com/Kailli/cloudSentinel) schedules HTTP checks, tracks incidents and retries failed notifications.
